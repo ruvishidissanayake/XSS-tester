@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>XSS Payload Tester (Educational)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>XSS Payload Tester (educational)</h1>
+    <p class="note">Only test locally or on systems you own. This app shows both <strong>vulnerable</strong> and <strong>safe</strong> rendering.</p>
+
+    <section class="card">
+      <h2>Analyze input</h2>
+      <textarea id="analyze-input" rows="4" placeholder="Type something to analyze..."></textarea>
+      <div class="row">
+        <button id="btn-analyze">Analyze</button>
+      </div>
+      <div id="analyze-result" class="result"></div>
+    </section>
+
+    <section class="card">
+      <h2>Reflected demo</h2>
+      <input id="reflect-input" placeholder="Input for reflected demo">
+      <div class="row">
+        <a id="link-vuln" class="btn" href="#" target="_blank">Open VULNERABLE reflect</a>
+        <a id="link-safe" class="btn" href="#" target="_blank">Open SAFE reflect</a>
+      </div>
+      <p class="hint">Links open new tabs to show the difference between encoded vs unencoded output.</p>
+    </section>
+
+    <section class="card">
+      <h2>Stored demo</h2>
+      <textarea id="store-input" rows="3" placeholder="Message to store (simulates stored XSS)"></textarea>
+      <div class="row">
+        <button id="btn-store">Store message</button>
+        <button id="btn-refresh">Refresh messages</button>
+      </div>
+      <div id="messages"></div>
+    </section>
+
+    <footer>
+      <small>Built for learning. Do not use on other people's websites.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
